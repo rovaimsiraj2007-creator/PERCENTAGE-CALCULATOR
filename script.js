@@ -10,19 +10,23 @@
 //     alert("FAIL")
 // }
 
-let totalmarks = prompt("Enter your Total marks ");
-let obtainedmarks = prompt("Enter your Obtained marks ");
+function calculate(){
+let totalmarks = Number(document.getElementById("totalmarks").value);
+let obtainedmarks = Number(document.getElementById("obtainedmarks").value);
 let percentage = (obtainedmarks / totalmarks) * 100;
-alert(percentage + "%");
+document.getElementById('result1').innerHTML="percentage:"+percentage+"%";
+
 
 if (percentage >= 90) {
-  alert("A GRADE");
-} else if (percentage >= 80) {
-  alert("B GRADE");
+  document.getElementById('result2').innerHTML="A-1 GRADE";
 } else if (percentage >= 70) {
-  alert("C GRADE");
-} else if (percentage >= 60) {
-  alert("D GRADE");
+  document.getElementById('result3').innerHTML="A GRADE";
+} else if (percentage >= 50) {
+  document.getElementById('result4').innerHTML="B GRADE";
+} else if (percentage >= 40) {
+  document.getElementById('result5').innerHTML="C GRADE";
 } else {
-  alert("GARDE F FAILED");
+  document.getElementById('result6').innerHTML="GARDE F FAILED";
+}
+
 }
